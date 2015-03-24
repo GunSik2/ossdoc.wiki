@@ -19,10 +19,8 @@ sudo service go-agent start
 1. 서버 접속
   웹브라우저로 접속 : http://host:8153/go
   
-
-1. loggregator build & test
+1. loggregator build & test (build_loggregator.sh)
   ```bash
-build_loggregator.sh
 #/bin/bash
 
 go_version=1.4
